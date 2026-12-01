@@ -1,0 +1,44 @@
+{
+  "set": "l10_one",
+  "set_hash": "d1bc1791ea25",
+  "judge_model": "ollama:qwen2.5:7b",
+  "temperature": null,
+  "runs": 3,
+  "ran_at": "2026-11-30T21:35:26.372092+00:00",
+  "self_consistency": [
+    1,
+    1
+  ],
+  "agreement": [
+    1,
+    1
+  ],
+  "agreement_wilson": [
+    0.207,
+    1.0
+  ],
+  "elapsed": 28.3,
+  "t_call_mean": 9.43,
+  "errors": 0,
+  "quote_found": [
+    0,
+    0
+  ],
+  "quote_empty": 3,
+  "cases": [
+    {
+      "id": "LB-11",
+      "label": "PASS",
+      "disputed": true,
+      "verdicts": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "majority": "PASS",
+      "stable": true,
+      "agree": true,
+      "quote_sample": ""
+    }
+  ]
+}
